@@ -1,0 +1,44 @@
+[
+    {
+        "name": "book1",
+        "autor": "diego",
+        "category": "drama",
+        "price": 10.5,
+        "stock": 50
+    },
+    {
+        "name": "book2",
+        "autor": "cho",
+        "category": "history",
+        "price": 20.99,
+        "stock": 49
+    },
+    {
+        "name": "book3",
+        "autor": "alejandro",
+        "category": "fiction",
+        "price": 25.5,
+        "stock": 20
+    },
+    {
+        "name": "book4",
+        "autor": "sebas",
+        "category": "anime",
+        "price": 25.1,
+        "stock": 50
+    },
+    {
+        "name": "book5",
+        "autor": "vero",
+        "category": "family",
+        "price": 30.5,
+        "stock": 38
+    },
+    {
+        "name": "book6",
+        "autor": "aponte",
+        "category": "sad",
+        "price": 0.1,
+        "stock": 970
+    }
+]

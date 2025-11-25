@@ -1,0 +1,67 @@
+[
+    {
+        "client": "daniela",
+        "product": {
+            "name": "book2",
+            "autor": "cho",
+            "category": "history",
+            "price": 20.99
+        },
+        "unitsSold": 6,
+        "date": "Mon Nov 24 20:15:09 2025",
+        "discount": "15.0%",
+        "totalSale": 107.049
+    },
+    {
+        "client": "vero",
+        "product": {
+            "name": "book3",
+            "autor": "alejandro",
+            "category": "fiction",
+            "price": 25.5
+        },
+        "unitsSold": 2,
+        "date": "Mon Nov 24 20:15:24 2025",
+        "discount": "0%",
+        "totalSale": 51.0
+    },
+    {
+        "client": "sebas",
+        "product": {
+            "name": "book6",
+            "autor": "aponte",
+            "category": "sad",
+            "price": 0.1
+        },
+        "unitsSold": 15,
+        "date": "Mon Nov 24 20:15:41 2025",
+        "discount": "10.0%",
+        "totalSale": 1.35
+    },
+    {
+        "client": "vallejo",
+        "product": {
+            "name": "book3",
+            "autor": "alejandro",
+            "category": "fiction",
+            "price": 25.5
+        },
+        "unitsSold": 12,
+        "date": "Mon Nov 24 20:19:37 2025",
+        "discount": "15.0%",
+        "totalSale": 260.1
+    },
+    {
+        "client": "antony",
+        "product": {
+            "name": "book1",
+            "autor": "cho",
+            "category": "drama",
+            "price": 10.5
+        },
+        "unitsSold": 25,
+        "date": "Mon Nov 24 20:19:52 2025",
+        "discount": "15.0%",
+        "totalSale": 223.125
+    }
+]
